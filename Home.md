@@ -1,6 +1,14 @@
+# Participantes
+
 Participante | correo Electrónico
 | ------- | -------
 Juan Jose Chica Osorio | [j.chicao@uniandes.edu.co](mailto:j.chicao@uniandes.edu.co)
 Alejandra Sandoval | [pa.sandoval@uniandes.edu.co](mailto:pa.sandoval@uniandes.edu.co)
 Daniel Becerra | [d.becerrao@uniandes.edu.co](mailto:d.becerrao@uniandes.edu.co)
 Andrés Felipe Vélez Vélez | [af.velezv1@uniandes.edu.co](mailto:af.velezv1@uniandes.edu.co)
+
+# Enlace estrategia de pruebas
+
+# Enlace a sistema de registro de incidencias
+
+# Enlace al video
