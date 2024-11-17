@@ -1,1 +1,0 @@
-Welcome to the misw4103-2024-15-pruebas-regresion wiki!
