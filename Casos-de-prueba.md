@@ -1,4 +1,4 @@
-## Casos de prueba References
+## Casos de prueba References - Version Ghost 4.5
 Id | Funcionalidad | Caso de Prueba | Descripción del Caso
 |----- |--------|-------|-------
 | P002 | Inicio de sesión | Inicio de sesión válido | Verificar que el usuario pueda iniciar sesión con credenciales válidas |
@@ -13,7 +13,7 @@ Id | Funcionalidad | Caso de Prueba | Descripción del Caso
 | P019 | Gestión de Miembros | Eliminación de miembros | Probar que el usuario pueda eliminar un miembro creado | 
 
 
-## Casos de prueba Test
+## Casos de prueba Test - Version Ghost 5.96
 Id | Funcionalidad | Caso de Prueba | Descripción del Caso
 |----- |--------|-------|-------
 | P001 | Inicio de sesión | Inicio de sesión inválido| Validar el manejo de credenciales incorrectas al intentar iniciar sesión |
