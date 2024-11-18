@@ -48,7 +48,7 @@ Id | Funcionalidad | Caso de Prueba | Descripción del Caso
 Id | Funcionalidad | Caso de Prueba | Descripción del Caso
 |----- |--------|-------|-------
 | P001 | Inicio de sesión | Inicio de sesión inválido| Validar el manejo de credenciales incorrectas al intentar iniciar sesión |
-| P003 | Inicio de sesión | Cerrar la sesión | Verificar que el usuario se pueda salir de forma segura de la aplicación |
+| P002 | Inicio de sesión | Inicio de sesión válido | Verificar que el usuario pueda iniciar sesión con credenciales válidas |
 | P004 | Gestión de Post | Creación de nuevo post | Probar que el usuario pueda crear un nuevo post en la plataforma |
 | P009 | Gestión de Post | Previsualización de un post | validar que el post se pueda ver desde la previsualización |
 | P010 | Gestión de Post | Programación de publicación | Probar que el usuario pueda programar un post en una fecha y hora especifica 
