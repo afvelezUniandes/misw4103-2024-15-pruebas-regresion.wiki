@@ -8,7 +8,7 @@ Daniel Becerra | [d.becerrao@uniandes.edu.co](mailto:d.becerrao@uniandes.edu.co)
 Andrés Felipe Vélez Vélez | [af.velezv1@uniandes.edu.co](mailto:af.velezv1@uniandes.edu.co)
 
 # Enlace estrategia de pruebas
-[Estrategia de Pruebas 1] (https://drive.google.com/file/d/1kAIHTJefPobE7OsYkRl7tHO8a9eJUoms/view?usp=sharing)
+[Estrategia de Pruebas 1](https://drive.google.com/file/d/1kAIHTJefPobE7OsYkRl7tHO8a9eJUoms/view?usp=sharing)
 
 [Estrategia de Pruebas 2](https://drive.google.com/file/d/1IHAAfMyBPvF7G-R9OcLJKpSAQFHqogU3/view?usp=sharing)
 
