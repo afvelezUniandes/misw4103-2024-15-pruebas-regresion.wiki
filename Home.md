@@ -12,3 +12,4 @@ Andrés Felipe Vélez Vélez | [af.velezv1@uniandes.edu.co](mailto:af.velezv1@un
 # Enlace a sistema de registro de incidencias
 
 # Enlace al video
+[video semana 6](https://youtu.be/J0GZTg4fpyI)
